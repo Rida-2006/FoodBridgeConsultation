@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795665799085,
+      "tag": "0000_foodbridge_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795667021280,
+      "tag": "0001_tighten_packaging_services_read",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795667363896,
+      "tag": "0002_profile_extras_reports_member_count",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795790975800,
+      "tag": "0003_scope_packaging_services_read",
+      "breakpoints": true
+    }
+  ]
+}
